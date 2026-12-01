@@ -1,6 +1,6 @@
 # Thingmill Website
 
-> The Thingmill corp website with Express version 2.0
+> The Thingmill website with Express version 3.0
 
 ## Preview
 
@@ -26,8 +26,8 @@ Description of the environment variables.
 HOST=0.0.0.0 # Local ip
 PORT=3000 # Port
 
-RECAPTCHA_PUBLIC=XXX # Your public Google Captcha api key
-RECAPTCHA_PRIVATE=XXX # Your private Google Captcha api key
+SESSION_SECRET=XXX # Random value (openssl rand -hex 32)
+ALTCHA_HMAC_SECRET=XXX # ALTCHA captcha secret, random value (openssl rand -hex 32)
 
 DISCORD_WEBHOOK=https://discordapp.com/api/webhooks/XXX/XXX # Optionnal, if you want to send contact form to a discord channel
 ```

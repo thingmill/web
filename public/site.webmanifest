@@ -1,19 +1,11 @@
 {
-    "name": "Thingmill - Une Entreprise Créative",
+    "name": "Thingmill - Collectif d'ingénierie",
     "short_name": "Thingmill",
     "icons": [
-        {
-            "src": "/img/icon/android-chrome-192x192.png",
-            "sizes": "192x192",
-            "type": "image/png"
-        },
-        {
-            "src": "/img/icon/apple-touch-icon-180x180.png",
-            "sizes": "512x512",
-            "type": "image/png"
-        }
+        { "src": "/img/icon/apple-touch-icon-192x192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "/img/icon/apple-touch-icon-180x180.png", "sizes": "180x180", "type": "image/png" }
     ],
-    "theme_color": "#4db6ac",
+    "theme_color": "#3A6186",
     "background_color": "#303030",
     "display": "standalone"
 }

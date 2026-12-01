@@ -1,464 +1,180 @@
 <!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <%- include('partials/head') %>
-  </head>
-  <body>
-    <header>
-      <%- include('partials/header') %>
-    </header>
-    <main>
-      <div class="uk-position-relative" id="accueil">
-        <div class="cover accueil">
-          <div class="uk-light uk-flex">
-            <div
-              class="uk-margin-xlarge-top uk-margin-large-left uk-margin-large-right">
-              <div class="cover-title">
-                <h1 class="uk-text-bold titre">Imaginer, <span
-                    class="primary">Innover</span> et Réaliser </h1>
-                <div>
-                  <a href="#about"
-                    class="uk-button button-titre uk-button-default uk-text-bold uk-margin-small-right">En
-                    Savoir Plus</a>
-                  <a href="#contact"
-                    class="uk-button button-titre uk-button-primary uk-text-bold button-header">
-                    <i class="fas fa-paper-plane uk-margin-small-right"></i>Nous
-                    Contacter
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="superposition uk-margin-xlarge-top">
-              <img style="margin-top: 6em;"
-                class="bg-card card-img uk-align-left" src="img/img-1.jpg"
-                alt="Soudure de la RetroBox">
-              <img style="margin-left: -6em; margin-top: 0em;"
-                class="bg-card card-img uk-align-left" src="img/img-2.jpg"
-                alt="Soudure de la RetroBox">
-              <img style="margin-left: -2em; margin-top: 3em;"
-                class="bg-card card-img uk-align-left" src="img/img-3.jpg"
-                alt="L'équipe qui code">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <header>
+    <%- include('partials/header') %>
+  </header>
+
+  <main>
+    <section class="tm-hero" id="accueil">
+      <div class="tm-wrap">
+        <h1>Imaginer, <span class="tm-accent">concevoir</span> et réaliser vos projets techniques</h1>
+        <p class="tm-hero__lead">Électronique, applications techniques, et des outils numériques offerts aux associations.</p>
+        <div class="tm-actions">
+          <a href="#electronique" class="tm-btn tm-btn--light">Découvrir nos pôles</a>
+          <a href="#contact" class="tm-btn tm-btn--accent">Parler d'un projet</a>
+        </div>
+      </div>
+      <a href="#collectif" class="tm-hero__down" aria-label="Défiler vers la suite">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </a>
+    </section>
+
+    <section class="tm-wrap tm-intro" id="collectif">
+      <h2 class="tm-h2">Deux ingénieurs, <span class="tm-accent">du matériel au logiciel</span></h2>
+      <p>Thingmill est un collectif d'ingénierie associatif. Cartes électroniques, logiciels, serveurs : nous prenons en charge un projet technique de bout en bout, de la conception à la mise en service. Les ressources générées financent les outils que nous offrons aux associations.</p>
+    </section>
+
+    <section class="tm-band tm-band--dark" id="electronique">
+      <div class="tm-wrap tm-pole">
+        <img class="tm-pole__img tm-pole__img--bench" src="/img/atelier/banc-electronique.webp" alt="Établi d'électronique : alimentations, oscilloscope, générateur et station de soudage" width="1200" height="784" loading="lazy">
+        <div class="tm-pole__text">
+          <h2 class="tm-h2">Électronique &amp; instrumentation</h2>
+          <p class="tm-pole__lead">Du schéma à la carte assemblée, jusqu'au banc qui la qualifie.</p>
+          <ul>
+            <li>Schémas et routage de circuits imprimés (PCB)</li>
+            <li>Prototypes, mise au point, petites séries</li>
+            <li>Bancs de test et de mesure, électroacoustique</li>
+            <li>Raccordement d'instruments existants à un PC</li>
+          </ul>
+          <p class="tm-deliver"><strong>Ce que vous recevez :</strong> fichiers de fabrication, nomenclature des composants, dossier de conception et rapport de mesure.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tm-band" id="applications">
+      <div class="tm-wrap tm-pole tm-pole--reverse">
+        <div class="tm-pole__text">
+          <h2 class="tm-h2">Applications techniques</h2>
+          <p class="tm-pole__lead">Le logiciel qui pilote le matériel et rend ses données exploitables.</p>
+          <ul>
+            <li>Acquisition de données, capteurs et instruments</li>
+            <li>Visualisation, courbes et rapports de mesure</li>
+            <li>Automatisation d'essais</li>
+            <li>Applications web, desktop ou embarquées</li>
+          </ul>
+          <p class="tm-deliver"><strong>Ce que vous recevez :</strong> code source, documentation d'utilisation et de maintenance.</p>
+        </div>
+        <img class="tm-pole__img tm-pole__img--shot" src="/img/atelier/appli-bk2318.webp" alt="Application de pilotage d'une imprimante de mesure Brüel &amp; Kjær 2318" width="862" height="672" loading="lazy">
+      </div>
+    </section>
+
+    <section class="tm-band grad" id="assos">
+      <div class="tm-wrap tm-pole">
+        <div class="tm-pole__aside">
+          <div class="tm-project">
+            <img src="/img/pageassos.webp" alt="Logo PageAssos" width="600" height="390" loading="lazy">
+            <div>
+              <h3>PageAssos</h3>
+              <p>L'annuaire en ligne des associations d'une commune.</p>
+              <a href="https://pagesassos.thingmill.fr/">Voir le projet →</a>
             </div>
           </div>
-          <div class="uk-position-bottom-center uk-margin-remove">
-            <i class="fas fa-chevron-down"></i>
+          <img class="tm-pole__photo" src="/img/atelier/baie-serveurs.webp" alt="Baie de serveurs Thingmill à Lannion" width="1200" height="822" loading="lazy">
+        </div>
+        <div class="tm-pole__text tm-pole__text--light">
+          <h2 class="tm-h2">Numérique pour les associations</h2>
+          <p class="tm-pole__lead">Des outils sur mesure, hébergés et administrés par nos soins, sans frais pour l'association.</p>
+          <ul>
+            <li>Site web et applications : adhérents, publications, billetterie</li>
+            <li>Hébergement sur nos serveurs, logiciels libres</li>
+            <li>Sauvegardes et maintenance assurées</li>
+            <li>Accompagnement pour reprendre la main sur vos outils</li>
+          </ul>
+          <p class="tm-deliver"><strong>Ce que reçoit votre association :</strong> un outil en ligne qui fonctionne, maintenu dans la durée, et vos données récupérables à tout moment.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tm-wrap tm-section" id="atelier">
+      <h2 class="tm-h2" style="margin-bottom: 28px">À l'<span class="tm-accent">atelier</span></h2>
+      <div class="tm-gallery">
+        <figure class="tm-gallery__wide">
+          <img src="/img/atelier/chambre-banc.webp" alt="Enceinte sur table tournante en chambre anéchoïque, interface audio et ordinateur de mesure" width="1400" height="976" loading="lazy">
+          <figcaption>Banc de mesure en chambre anéchoïque</figcaption>
+        </figure>
+        <figure>
+          <img src="/img/atelier/oscilloscope.webp" alt="Signal relevé à l'oscilloscope" width="1400" height="1050" loading="lazy">
+          <figcaption>Relevé à l'oscilloscope</figcaption>
+        </figure>
+        <figure>
+          <img src="/img/atelier/carte-thingmill.webp" alt="Carte électronique Thingmill en cours d'assemblage" width="1200" height="800" loading="lazy">
+          <figcaption>Assemblage d'une carte Thingmill</figcaption>
+        </figure>
+        <figure>
+          <img src="/img/atelier/prototype.webp" alt="Mise au point d'un prototype électronique" width="1200" height="800" loading="lazy">
+          <figcaption>Mise au point d'un prototype</figcaption>
+        </figure>
+        <figure>
+          <img src="/img/atelier/laboratoire.webp" alt="Remise en état d'un équipement au laboratoire" width="1000" height="715" loading="lazy">
+          <figcaption>Remise en état d'un équipement</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="tm-wrap tm-section" id="equipe">
+      <h2 class="tm-h2" style="margin-bottom: 32px">Le <span class="tm-accent">collectif</span></h2>
+      <div class="tm-team">
+        <div class="tm-member">
+          <img src="/img/team/valentin.webp" alt="Valentin Derouet" width="400" height="400" loading="lazy">
+          <div>
+            <h3>Valentin Derouet</h3>
+            <p class="tm-member__role">Ingénieur télécoms</p>
+            <p>Électronique, instrumentation, mesure acoustique</p>
+            <a class="tm-member__site" href="https://valentinderouet.fr/" target="_blank" rel="noopener">valentinderouet.fr ↗</a>
           </div>
         </div>
-
-        <div class="uk-margin-large-top" id="about">
-          <div class="container">
-            <h1 class="uk-text-bold">Qui <span class="primary">sommes</span>
-              nous ?
-            </h1>
-            <p>Fondée en 2018 par trois étudiants en ingénierie, Thingmill est une entreprise indépendante née de la volonté de concevoir, expérimenter et proposer des solutions techniques innovantes. Portés par une passion commune pour l'électronique, le développement logiciel et les systèmes embarqués, nous mettons à profit notre temps libre, en parallèle de nos études, pour développer des projets sur mesure dans des domaines variés allant de la conception de circuits imprimés à la création d'applications web techniques et à la gestion d’infrastructures informatiques.</p>
-          </div>
-        </div>
-        <div class="uk-margin-large-top degrade right">
-          <div class="container">
-            <h1 class="uk-text-bold">Que <span class="primary">faisons</span>
-              nous ?
-            </h1>
-            <p>Nous concevons des solutions techniques sur mesure, qu’il s’agisse d’objets électroniques, d’applications métiers ou de services d’infrastructure. Notre objectif est de répondre à des besoins concrets par l’innovation, en combinant conception, développement et déploiement. Nous proposons notamment de l’infogérance pour TPE/PME ainsi que de l’hébergement web sur une infrastructure sécurisée, entièrement administrée par Thingmill.</p>
-          </div>
-        </div>
-        <div class="uk-margin-large-top uk-margin-large-bottom" id="team">
-          <div class="container center">
-            <h1 class="uk-text-bold">Notre Équipe</h1>
-          </div>
-          <div class="uk-child-width-1-2@m uk-margin-large-top team" uk-grid>
-            <div>
-              <div class="uk-card uk-card-default">
-                <div class="uk-card-media-top">
-                  <img src="img/team/valentin.jpg" alt="Valentin">
-                </div>
-                <div class="uk-card-body">
-                  <h3 class="uk-card-title">Valentin Derouet</h3>
-                  <p><%= getAge(2002, 4, 15) %> ans, ingénieur télécoms, conception électronique embarquée (EDA/CAD)</p>
-                  <li class="personnal-icon">
-                    <a href="https://www.linkedin.com/in/valentin-derouet/">
-                      <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/StoneSet">
-                      <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://twitter.com/_StoneSet">
-                      <i class="fa-brands fa-x-twitter"></i>
-                    </a>
-                    <a href="https://valentinderouet.fr/">
-                      <i class="fas fa-globe"></i>
-                    </a>
-                  </li>
-                </div>
-              </div>
-            </div>
-            <div>
-              <div class="uk-card uk-card-default">
-                <div class="uk-card-media-top">
-                  <img src="img/team/matthieu.jpg" alt="Matthieu">
-                </div>
-                <div class="uk-card-body">
-                  <h3 class="uk-card-title">Matthieu Bessat</h3>
-                  <p><%= getAge(2002, 10, 17) %> ans, dev web full-stack (PHP, Symfony, Python, Node.js et Nuxt/Vue), front-end et back-end</p>
-                  <li class="personnal-icon">
-                    <a href="https://github.com/lefuturiste">
-                      <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://attreno.fr/deck/@mbess">
-                      <i class="fa-brands fa-mastodon"></i>
-                    </a>
-                    <a
-                      href="https://www.linkedin.com/in/matthieu-bessat-932098167/">
-                      <i class="fab fa-linkedin"></i>
-                    </a>
-                    <a href="http://matthieubessat.fr/">
-                      <i class="fas fa-globe"></i>
-                    </a>
-                  </li>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="uk-margin-large-top uk-margin-large-bottom" id="service">
-          <div class="container center">
-            <h1 class="uk-text-bold">Nos Services</h1>
-          </div>
-
-          <!-- Hébergement et apps web pour associations -->
-          <div class="uk-card uk-card-default uk-grid-collapse uk-child-width-1-2@s uk-margin-large uk-margin-large-left uk-margin-large-right" uk-grid>
-            <div class="uk-card-media-left uk-cover-container">
-              <img src="img/activities/website.jpg" alt="Hébergement web pour associations" uk-cover>
-              <canvas width="600" height="400"></canvas>
-            </div>
-            <div>
-              <div class="uk-card-body">
-                <h3 class="uk-card-title">Applications web & hébergement associatif</h3>
-                <p>Des outils sur-mesure pour les acteurs associatifs</p>
-                <p>Nous développons des applications web techniques dédiées aux besoins spécifiques des associations : gestion d'adhérents, publications, billetterie, communication interne, etc. Le tout hébergé sur notre infrastructure sécurisée et gérée par nos soins.</p>
-                <a href="#contact">Demandez un devis gratuitement</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Gestion d'infrastructure réseau -->
-          <div class="uk-card uk-card-default uk-grid-collapse uk-child-width-1-2@s uk-margin-large uk-margin-large-left uk-margin-large-right" uk-grid>
-            <div class="uk-card-media-left uk-cover-container">
-              <img src="img/activities/server.jpg" alt="Gestion d'infrastructure" uk-cover>
-              <canvas width="600" height="400"></canvas>
-            </div>
-            <div>
-              <div class="uk-card-body">
-                <h3 class="uk-card-title">Gestion d'infrastructure & supervision</h3>
-                <p>Externalisez votre infrastructure informatique</p>
-                <p>Nous assurons la gestion, la supervision et la maintenance à distance de vos serveurs et applications critiques. Déploiement, monitoring, backups et sécurité sont entièrement pris en charge. Vous vous concentrez sur votre cœur de métier, nous gérons le reste.</p>
-                <a href="#contact">Discutons de vos besoins</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Conception électronique et PCB -->
-          <div class="uk-card uk-card-default uk-grid-collapse uk-child-width-1-2@s uk-margin-large uk-margin-large-left uk-margin-large-right" uk-grid>
-            <div class="uk-flex-last@s uk-card-media-right uk-cover-container">
-              <img src="img/activities/electronic.png" alt="Conception électronique EDA / CAD" uk-cover>
-              <canvas width="600" height="400"></canvas>
-            </div>
-            <div>
-              <div class="uk-card-body">
-                <h3 class="uk-card-title">Conception électronique (EDA / CAD)</h3>
-                <p>Prototypage et conception de circuits imprimés</p>
-                <p>De l'idée au PCB : nous concevons vos schémas, routons vos circuits et assurons la mise en production avec nos outils EDA/CAD professionnels. Nos services s'adressent aux porteurs de projets, startups industrielles ou domaines spécifiques (audio, IoT, etc.).</p>
-                <a href="#contact">Présentez-nous votre projet</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Développement d'applications techniques personnalisées -->
-          <div class="uk-card uk-card-default uk-grid-collapse uk-child-width-1-2@s uk-margin-large uk-margin-large-left uk-margin-large-right" uk-grid>
-            <div class="uk-card-media-left uk-cover-container">
-              <img src="img/activities/dbplotter.png" alt="Développement d'applications techniques" uk-cover>
-              <canvas width="600" height="400"></canvas>
-            </div>
-            <div>
-              <div class="uk-card-body">
-                <h3 class="uk-card-title">Développement d'applications techniques</h3>
-                <p>Logiciels sur-mesure pour cas d'usage spécialisés</p>
-                <p>Nous concevons des applications web ou desktop techniques dans des domaines tels que l'acoustique, l'instrumentation, la gestion de capteurs ou la visualisation de données. Chaque application est construite pour répondre à des besoins précis, avec un haut niveau d’ingénierie.</p>
-                <a href="#contact">Expliquez-nous votre besoin</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="uk-margin-large-top uk-margin-large-bottom" id="project">
-          <div class="center">
-            <h1 class="uk-text-bold">Nos Projets</h1>
-
-            <div class="uk-visible@m">
-              <div class="uk-margin-large-top uk-column-1-2 uk-grid-match">
-                <div
-                  class="feature-content  uk-padding-small uk-padding-remove-vertical">
-                  <h1 class="uk-text-bold">Projet <span
-                      style="color : #FF4C4C;">RETROBOX</span>
-                  </h1>
-                  <p>Une console, 20 ans de jeux, 35 ans de technologies</p>
-                  <p>La RetroBox est une console portative, open-source et DIY,
-                    qui
-                    tourne sur RetroPie. Vous pouvez rejouer à tous les jeux de
-                    votre
-                    enfance, avec son autonomie de 6 heures vous allez passer
-                    des
-                    heures de plaisirs ! </p>
-                  <a class="link" href="https://retrobox.tech">
-                    <p>En savoir plus sur le Projet &nbsp; <span
-                        style="color : #FF4C4C;">
-                        <i class="fas fa-arrow-circle-right"></i>
-                      </span>
-                    </p>
-                  </a>
-                  <li class="personnal-icon">
-                    <a style="color: #FF4C4C;"
-                      href="https://github.com/retrobox">
-                      <i class="fab fa-github"></i>
-                    </a>
-                    <a style="color: #FF4C4C;"
-                      href="https://twitter.com/RetroBoxSP">
-                      <i class="fa-brands fa-x-twitter"></i>
-                    </a>
-                    <a style="color: #FF4C4C;"
-                      href="https://www.kickstarter.com/projects/thingmill/549296153?ref=34wlle&token=c7f8bbc8">
-                      <i class="fab fa-kickstarter"></i>
-                    </a>
-                    <a style="color: #FF4C4C;"
-                      href="https://discord.gg/TzNNQnP">
-                      <i class="fab fa-discord"></i>
-                    </a>
-                    <a style="color: #FF4C4C;" href="https://retrobox.tech/fr/">
-                      <i class="fas fa-globe"></i>
-                    </a>
-                  </li>
-                </div>
-                <div class>
-                  <img
-                    style="background: linear-gradient(180deg, rgba(255,76,76,1) 0%, rgba(0,212,255,0) 100%);"
-                    class="bg-card card-img uk-align-left project"
-                    src="img/retrobox.png" alt="La console RetroBox">
-                </div>
-              </div>
-              <div class="uk-margin-large-top uk-column-1-2 uk-grid-match">
-                <div
-                  class="feature-content uk-padding-small uk-padding-remove-vertical">
-                  <h1 class="uk-text-bold">Projet <span
-                      style="color : #FFA44C;">PAGEASSOS</span>
-                  </h1>
-                  <p>Montrez et partagez vos associations locales !</p>
-                  <p>PageAssos est un service permettant aux communes de
-                    répertorier
-                    sur un site web toutes leurs associations ! Le principe est
-                    assez
-                    simple, un habitant d'une commune ou d'une commune voisine
-                    se rend
-                    sur le site web et il peut ainsi facilement trouver toutes
-                    les
-                    associations qu'il l'intéresse !</p>
-                  <a class="link" href="https://pagesassos.thingmill.fr/">
-                    <p>En savoir plus sur le Projet &nbsp; <span
-                        style="color : #FFA44C;">
-                        <i class="fas fa-arrow-circle-right"></i>
-                      </span>
-                    </p>
-                  </a>
-                  <li class="personnal-icon">
-                    <a style="color: #FFA44C;"
-                      href="https://discord.gg/TzNNQnP">
-                      <i class="fab fa-discord"></i>
-                    </a>
-                    <a style="color: #FFA44C;"
-                      href="https://pagesassos.thingmill.fr/">
-                      <i class="fas fa-globe"></i>
-                    </a>
-                  </li>
-                </div>
-                <div class>
-                  <img
-                    style="background: linear-gradient(180deg, rgba(255,164,76,1) 0%, rgba(0,212,255,0) 100%);"
-                    class="bg-card card-img uk-align-left project"
-                    src="img/LogoPageAssosByThingmill.png"
-                    alt="Logo du service PageAssos">
-                </div>
-              </div>
-            </div>
-            <div class="uk-hidden@m uk-margin-large-top">
-              <!-- Card for RETROBOX -->
-              <div
-                class="uk-card uk-card-default uk-grid-collapse uk-child-width-1-1 uk-margin uk-card-secondary"
-                uk-grid>
-                <div class="uk-card-media-top">
-                  <img src="img/retrobox.png" alt="La console RetroBox">
-                </div>
-                <div class="uk-card-body">
-                  <h3 class="uk-card-title-mobile"
-                    style="color : #FF4C4C;">Projet RETROBOX</h3>
-                  <div class="text-card-mobile">
-                    <p>Une console, 20 ans de jeux, 35 ans de technologies</p>
-                    <p>La RetroBox est une console portative, open-source et
-                      DIY, qui tourne sur RetroPie. Vous pouvez
-                      rejouer à tous les jeux de votre enfance, avec son
-                      autonomie de 6 heures vous allez passer des
-                      heures
-                      de plaisirs !</p>
-                    <a href="https://retrobox.tech">En savoir plus sur le Projet
-                      <i
-                        class="fas fa-arrow-circle-right"></i></a>
-                  </div>
-                </div>
-              </div>
-              <!-- Card for PAGEASSOS -->
-              <div
-                class="uk-card uk-card-default uk-grid-collapse uk-child-width-1-1 uk-margin uk-card-secondary"
-                uk-grid>
-                <div class="uk-card-media-top">
-                  <img src="img/LogoPageAssosByThingmill.png"
-                    alt="Logo du service PageAssos">
-                </div>
-                <div class="uk-card-body">
-                  <h3 class="uk-card-title-mobile"
-                    style="color : #FFA44C;">PAGEASSOS</h3>
-                  <div class="text-card-mobile">
-                    <p>Montrez et partagez vos associations locales !</p>
-                    <p>PageAssos est un service permettant aux communes de
-                      répertorier
-                      sur un site web toutes leurs associations ! Le principe
-                      est assez
-                      simple, un habitant d'une commune ou d'une commune voisine
-                      se rend
-                      sur le site web et il peut ainsi facilement trouver toutes
-                      les
-                      associations qu'il l'intéresse !</p>
-                    <a href="https://pagesassos.thingmill.fr/">En savoir plus
-                      sur le Projet <i
-                        class="fas fa-arrow-circle-right"></i></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="uk-margin-large-top" id="contact">
-          <div class="container center">
-            <h1 class="uk-text-bold">Nous Contacter</h1>
-          </div>
-          <div class="container">
-            <div
-              class="uk-margin-large-top card uk-child-width-1-4@s uk-height-match socials"
-              uk-grid>
-              <div>
-                <div
-                  class="uk-card uk-card-default uk-card-hover uk-card-body uk-card-primary uk-height-medium">
-                  <i class="fas fa-phone icon"></i>
-                  <h3 class="uk-card-title">Par Téléphone</h3>
-                  <button class="uk-button uk-button-default uk-text-bold"
-                    onclick="window.location.href = 'tel:+33769997549';">+33 7
-                    69 99
-                    75 49</button>
-                </div>
-              </div>
-              <div>
-                <div
-                  class="uk-card uk-card-default uk-card-hover uk-card-body uk-card-secondary uk-height-medium">
-                  <i class="fa-brands fa-x-twitter icon"></i>
-                  <h3 class="uk-card-title">Par Twitter</h3>
-                  <button class="uk-button uk-button-default uk-text-bold"
-                    onclick="window.location.href = 'https://twitter.com/Thingmill_Corp';">@Thingmill_Corp</button>
-                </div>
-              </div>
-              <div>
-                <div
-                  class="uk-card uk-card-default uk-card-hover uk-card-body uk-card-primary uk-height-medium">
-                  <i class="fas fa-envelope icon-alternative"></i>
-                  <h3 class="uk-card-title">Par Email</h3>
-                  <button class="uk-button uk-button-default uk-text-bold"
-                    onclick="window.location.href = 'mailto:contact@thingmill.fr';">contact@thingmill.fr</button>
-                </div>
-              </div>
-              <div>
-                <div
-                  class="uk-card uk-card-default uk-card-hover uk-card-body uk-card-secondary uk-height-medium">
-                  <i class="fab fa-discord icon"></i>
-                  <h3 class="uk-card-title">Par Discord</h3>
-                  <button class="uk-button uk-button-default uk-text-bold"
-                    onclick="window.location.href = 'https://discord.com/invite/TzNNQnP';">  Notre communauté Discord</button>
-                </div>
-              </div>
-            </div>
-            <form action="/contact" method="POST"
-              class="uk-grid-small uk-margin-large-top" uk-grid
-              id="contact-form">
-              <legend class="uk-legend uk-heading-divider">Formulaire de
-                contact</legend>
-              <div class="uk-width-1-2@s">
-                <label class="uk-form-label" for="name">Nom</label>
-                <input class="uk-input" name="name" id="name" required
-                  type="text">
-              </div>
-              <div class="uk-width-1-2@s">
-                <label class="uk-form-label" for="email">Adresse Mail</label>
-                <input class="uk-input" name="email" id="email" required
-                  type="email">
-              </div>
-              <div class="uk-width-1-1@s">
-                <label class="uk-form-label"
-                  for="form-stacked-select">Objet</label>
-                <select class="uk-select" name="subject"
-                  id="form-stacked-select" required>
-                  <option value="Demande de devis">Demande de devis</option>
-                  <option value="Achat d'une licence PageAssos">Achat d'une
-                    licence
-                    PageAssos</option>
-                  <option
-                    value="Renseignements sur nos services proposés">Renseignements
-                    sur nos services proposés</option>
-                  <option value="Autre">Autre</option>
-                </select>
-              </div>
-              <div class="uk-width-1-1@s">
-                <label class="uk-form-label" for="message">Message</label>
-                <textarea class="uk-textarea" name="message" id="message"
-                  required rows="5"></textarea>
-              </div>
-              <input type="hidden" name="recaptcha" id="recaptcha-response">
-              <div class="uk-width-1-1@s">
-                <div class="g-recaptcha" data-sitekey="<%= recaptchaKey %>"
-                  data-callback="reCaptchaCallback">
-                </div>
-              </div>
-              <div class="uk-child-width-1-1@s">
-                <% if (messages.error) { %>
-                <div class="uk-alert-danger" uk-alert>
-                  <a class="uk-alert-close" uk-close></a>
-                  <p>
-                    <%= messages.error %>
-                  </p>
-                </div>
-                <% } %>
-                <% if (messages.success) { %>
-                <div class="uk-alert-success" uk-alert>
-                  <a class="uk-alert-close" uk-close></a>
-                  <p>
-                    <%= messages.success %>
-                  </p>
-                </div>
-                <% } %>
-                <button class="uk-button uk-button-default uk-text-bold"
-                  type="submit">Envoyer</button>
-              </div>
-            </form>
+        <div class="tm-member">
+          <img src="/img/team/matthieu.webp" alt="Matthieu Bessat" width="400" height="395" loading="lazy">
+          <div>
+            <h3>Matthieu Bessat</h3>
+            <p class="tm-member__role">Développeur full-stack</p>
+            <p>Web, administration système, DevOps</p>
+            <a class="tm-member__site" href="https://matthieubessat.fr/fr/" target="_blank" rel="noopener">matthieubessat.fr ↗</a>
           </div>
         </div>
       </div>
-    </main>
-    <!--FOOTER-->
-    <footer>
-      <%- include('partials/footer') %>
-    </footer>
-  </body>
+    </section>
+
+    <section class="tm-wrap tm-contact" id="contact">
+      <div class="tm-contact__intro">
+        <h2 class="tm-h2">Un <span class="tm-accent">projet</span> ?</h2>
+        <p>Décrivez votre besoin en quelques lignes, nous revenons vers vous rapidement.</p>
+        <p><a href="mailto:contact@thingmill.fr">contact@thingmill.fr</a></p>
+      </div>
+      <form class="tm-form" action="/contact" method="POST">
+        <% if (messages.error) { %>
+          <% messages.error.forEach(function (m) { %><p class="tm-alert tm-alert--error" role="alert"><%= m %></p><% }) %>
+        <% } %>
+        <% if (messages.success) { %>
+          <p class="tm-alert tm-alert--success" role="status"><%= messages.success %></p>
+        <% } %>
+        <label>Nom<input type="text" name="name" required maxlength="255" autocomplete="name"></label>
+        <label>Adresse e-mail<input type="email" name="email" required maxlength="255" autocomplete="email"></label>
+        <label>Type de demande
+          <select name="subject" required>
+            <option value="Électronique et instrumentation">Électronique et instrumentation</option>
+            <option value="Application technique">Application technique</option>
+            <option value="Association">Association</option>
+            <option value="Autre">Autre</option>
+          </select>
+        </label>
+        <label>Votre besoin<textarea name="message" rows="5" required minlength="5" maxlength="955"></textarea></label>
+        <div class="tm-hp" aria-hidden="true">
+          <label>Ne pas remplir ce champ<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <altcha-widget challenge="/altcha/challenge" language="fr" type="checkbox" configuration='{"hideFooter": true}'></altcha-widget>
+        <button type="submit" class="tm-btn tm-btn--accent">Envoyer</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <%- include('partials/footer') %>
+  </footer>
+  <script type="module" src="/js/altcha.min.js"></script>
+</body>
 </html>

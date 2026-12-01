@@ -1,36 +1,25 @@
 <!DOCTYPE html>
 <html lang="fr">
-   <head>
-      <%- include('../partials/head') %>
-   </head>
-   <body>
-      <header>
-         <%- include('../partials/header') %>
-      </header>
-      <main>
-         <div
-            class="uk-container uk-margin-xlarge-top uk-text-center uk-flex uk-flex-center uk-flex-middle uk-flex-column">
-            <h1>Oh non...</h1>
-            <img src="../img/404.gif" alt="Page Not Found"
-               class="uk-margin-auto uk-animation-fade"
-               style="max-width:500px;">
-            <h2>La page que vous cherchez n'existe pas</h2>
-            <div class="uk-margin-bottom">
-               <p><b>Cela peut être dû à :</b></p>
-               <ul class="uk-list uk-list-bullet">
-                  <li>La page est en construction</li>
-                  <li>La page n'existe pas</li>
-                  <li>La page est introuvable</li>
-                  <li>Bug interne du site</li>
-               </ul>
-               <p>Contactez-nous : <a href="mailto:contact@thingmill.fr"
-                     class="uk-link-reset">contact@thingmill.fr</a></p>
+<head>
+    <%- include('../partials/head') %>
+</head>
+<body>
+    <header>
+        <%- include('../partials/header') %>
+    </header>
+    <main>
+        <div class="tm-wrap tm-page tm-404">
+            <p class="tm-404__code">404</p>
+            <h1>Cette page n'existe pas</h1>
+            <p>Elle a peut-être été déplacée ou supprimée. Vérifiez l'adresse ou repartez de l'accueil.</p>
+            <div class="tm-actions">
+                <a href="/" class="tm-btn tm-btn--light">Retour à l'accueil</a>
+                <a href="mailto:contact@thingmill.fr" class="tm-btn tm-btn--accent">Nous écrire</a>
             </div>
-         </div>
-      </main>
-      <!--FOOTER-->
-      <footer>
-         <%- include('../partials/footer') %>
-      </footer>
-   </body>
+        </div>
+    </main>
+    <footer>
+        <%- include('../partials/footer') %>
+    </footer>
+</body>
 </html>

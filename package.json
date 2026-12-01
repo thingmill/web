@@ -1,6 +1,6 @@
 {
   "name": "thingmill-web",
-  "version": "2.5.0",
+  "version": "3.0.0",
   "description": "The thingmill.fr web site.",
   "main": "index.js",
   "scripts": {
@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/thingmill/web#readme",
   "dependencies": {
-    "axios": "latest",
+    "altcha-lib": "^2.10.0",
     "body-parser": "latest",
     "connect-flash": "^0.1.1",
     "cookie-parser": "^1.4.6",
@@ -44,5 +44,8 @@
     "querystring": "latest",
     "recaptcha": "latest",
     "request": "latest"
+  },
+  "devDependencies": {
+    "altcha": "^3.7.0"
   }
 }

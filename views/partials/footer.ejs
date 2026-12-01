@@ -1,51 +1,20 @@
-<div class="uk-footer" style="background-color: #202020;">
-  <div class="uk-container ">
-    <div class="uk-grid-match uk-grid-divider" uk-grid>
-      <div class="uk-width-expand">
-        <a href="https://thingmill.fr">
-          <img src="/img/thingmill_logo_white.png" class="logo-footer" alt="Logo Thingmill" style="max-height: 50px;">
-        </a>
-        <p>
-          © Thingmill 
-          <% if (startYear === currentYear) { %>
-            <%= currentYear %>
-          <% } else { %>
-            <%= startYear %>–<%= currentYear %>
-          <% } %> - RCS 890 687 601 Alençon
-        </p>
-      </div>
-      <div class="uk-width-auto">
-        <ul class="uk-list uk-list-divider">
-          <li>
-            <a href="https://status.thingmill.fr" target=”_blank” class="uk-link-reset">🚦 Status des services</a>
-          </li>
-          <li>
-            <a href="/notice" class="uk-link-reset">Mentions légales</a>
-          </li>
-          <li>
-            <a href="/terms" class="uk-link-reset">Conditions générales d'utilisation</a>
-          </li>
-          <li>
-            <a href="/privacy" class="uk-link-reset">Politique de confidentialité</a>
-          </li>
-          <li>
-            <a href="/abuse" class="uk-link-reset">Reporter un abus</a>
-          </li>
+<div class="tm-footer">
+    <div class="tm-wrap tm-footer__inner">
+        <div>
+            <a href="/"><img src="/img/thingmill_logo_white.png" alt="Thingmill" width="167" height="40"></a>
+            <p class="tm-footer__copy">© Thingmill <% if (startYear === currentYear) { %><%= currentYear %><% } else { %><%= startYear %>-<%= currentYear %><% } %> - Collectif d'ingénierie associatif</p>
+            <ul class="tm-footer__social" aria-label="Réseaux sociaux">
+                <li><a href="https://www.linkedin.com/company/thingmill" aria-label="Thingmill sur LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4z"/></svg></a></li>
+                <li><a href="https://x.com/Thingmill_Corp" aria-label="Thingmill sur X"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77zm-1.08 16.18h1.7L7.4 4.73H5.58z"/></svg></a></li>
+                <li><a href="https://github.com/thingmill" aria-label="Thingmill sur GitHub"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a></li>
+            </ul>
+        </div>
+        <ul class="tm-footer__links">
+            <li><a href="https://status.thingmill.fr" target="_blank" rel="noopener">🚦 État des services</a></li>
+            <li><a href="/notice">Mentions légales</a></li>
+            <li><a href="/terms">Conditions d'utilisation</a></li>
+            <li><a href="/privacy">Confidentialité</a></li>
+            <li><a href="/abuse">Signaler un abus</a></li>
         </ul>
-      </div>
     </div>
-    <div class="uk-text-center uk-margin-top">
-      Suivez-nous sur :
-      <a href="https://facebook.com/Thingmill" target=”_blank” uk-icon="icon: facebook"></a>
-      <a href="https://twitter.com/Thingmill_Corp" target=”_blank” uk-icon="icon: twitter"></a>
-      <a href="https://linkedin.com/company/thingmill" target=”_blank” uk-icon="icon: linkedin"></a>
-    </div>
-  </div>
 </div>
-<!-- Scripts -->
-<script src="https://www.google.com/recaptcha/api.js" async defer></script>
-<script>
-  function reCaptchaCallback(response) {
-    document.getElementById('recaptcha-response').value = response;
-  }
-</script>
